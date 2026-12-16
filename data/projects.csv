@@ -1,0 +1,201 @@
+rank_by_stars,project,repository,github_stars,github_language,kind,app_framework,frontend,web_framework,build_tool,database,orm,ai,runtime,qmetrics_page
+1,REA,https://github.com/morluto/rea,498539,TypeScript,app,,,,,,,,,https://qmetrics.net/rea
+2,OpenClaw,https://github.com/openclaw/openclaw,396130,TypeScript,app,GTK; Tauri,Solid,Express,Vite,PostgreSQL; SQLite,,Anthropic SDK; Google Gen AI SDK; Model Context Protocol SDK; OpenAI SDK,Tokio,https://qmetrics.net/openclaw
+3,Hermes Agent,https://github.com/NousResearch/hermes-agent,271728,Python,app,Electron; Tauri,React,FastAPI; aiohttp,Vite,,,OpenAI SDK,Tokio,https://qmetrics.net/hermes-agent
+4,OpenCode,https://github.com/anomalyco/opencode,232885,Rust,app,,Solid,Hono,Vite,SQLite,Drizzle,Claude Agent SDK,Bun; Tokio,https://qmetrics.net/opencode
+5,Firecrawl,https://github.com/firecrawl/firecrawl,220105,TypeScript,service,,,Express; axum,,PostgreSQL; Redis,,Vercel AI SDK,Tokio,https://qmetrics.net/firecrawl
+6,yt-dlp,https://github.com/yt-dlp/yt-dlp,215295,Python,app,,,,,,,,,https://qmetrics.net/yt-dlp
+7,n8n,https://github.com/n8n-io/n8n,214067,TypeScript,service,,Vue,Astro; Express,Vite,PostgreSQL; Qdrant; Redis; SQLite,,LangChain; LangGraph; Model Context Protocol SDK; Vercel AI SDK,,https://qmetrics.net/n8n
+8,Ponytail,https://github.com/DietrichGebert/ponytail,212161,JavaScript,app,,,,,,,,,https://qmetrics.net/ponytail
+9,Visual Studio Code,https://github.com/microsoft/vscode,195572,TypeScript,app,Electron,,,,,,,Tokio,https://qmetrics.net/vscode
+10,Ollama,https://github.com/ollama/ollama,190136,Go,service,Bubble Tea (terminal UI),React,Gin,Vite,SQLite,,Ollama client,,https://qmetrics.net/ollama
+11,Orca,https://github.com/stablyai/orca,180218,TypeScript,app,Electron; Expo; React Native,React,Hono,Vite,PostgreSQL,,Claude Agent SDK,,https://qmetrics.net/orca
+12,Stable Diffusion web UI,https://github.com/AUTOMATIC1111/stable-diffusion-webui,165437,Python,service,Gradio,,FastAPI,,,,PyTorch; Transformers,,https://qmetrics.net/stable-diffusion-web-ui
+13,Clash Verge Rev,https://github.com/clash-verge-rev/clash-verge-rev,164241,TypeScript,app,GTK; Tauri,React,warp,Vite,,,,Tokio,https://qmetrics.net/clash-verge-rev
+14,UI UX Pro Max,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,163395,Python,app,,React,Next.js,,,,,Bun,https://qmetrics.net/ui-ux-pro-max
+15,CC Switch,https://github.com/farion1231/cc-switch,160999,Rust,app,GTK; Tauri,React,axum,Vite,SQLite,,Model Context Protocol SDK,Tokio,https://qmetrics.net/cc-switch
+16,scrcpy,https://github.com/Genymobile/scrcpy,157383,C,app,,,,,,,,,https://qmetrics.net/scrcpy
+17,Langflow,https://github.com/langflow-ai/langflow,157254,Python,service,,React,FastAPI; Starlette; aiohttp,Vite,ClickHouse; DuckDB; MongoDB; Redis; SQLite,SQLAlchemy; SQLModel,Google Gen AI SDK; LangChain; LiteLLM; Model Context Protocol SDK; ONNX Runtime; OpenAI SDK; Transformers,,https://qmetrics.net/langflow
+18,Spec Kit,https://github.com/github/spec-kit,155448,Python,app,,,,,,,Model Context Protocol SDK,,https://qmetrics.net/spec-kit
+19,ComfyUI,https://github.com/Comfy-Org/ComfyUI,151206,Python,app,,,aiohttp,,,SQLAlchemy,PyTorch; Transformers,,https://qmetrics.net/comfyui
+20,MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,149075,Python,service,Streamlit; Tauri,,FastAPI; Starlette,,Redis,,Google Gen AI SDK; LiteLLM; OpenAI SDK,,https://qmetrics.net/moneyprinterturbo
+21,PowerToys,https://github.com/microsoft/PowerToys,142210,C,app,WPF; WinUI / Windows App SDK,,,,SQLite,,OpenAI SDK,,https://qmetrics.net/powertoys
+22,youtube-dl,https://github.com/ytdl-org/youtube-dl,141762,Python,app,,,,,,,,,https://qmetrics.net/youtube-dl
+23,llama.cpp,https://github.com/ggml-org/llama.cpp,139154,C++,app,,Svelte,SvelteKit,Vite,,,PyTorch; Transformers,,https://qmetrics.net/llama-cpp
+24,Codex,https://github.com/openai/codex,138311,Rust,app,Ratatui (terminal UI),,axum,,,sqlx,Model Context Protocol SDK,Tokio,https://qmetrics.net/codex
+25,Excalidraw,https://github.com/excalidraw/excalidraw,137379,TypeScript,service,,React,,Vite,,,,,https://qmetrics.net/excalidraw
+26,RustDesk,https://github.com/rustdesk/rustdesk,135183,Rust,app,Flutter; GTK; winit (native window),,,,,,,Tokio,https://qmetrics.net/rustdesk
+27,Kubernetes,https://github.com/kubernetes/kubernetes,128895,Go,service,,,,,,,,,https://qmetrics.net/kubernetes
+28,VoiceStudio,https://github.com/debpalash/VoiceStudio,127135,Python,app,Electron,React,FastAPI,Vite,,SQLAlchemy,LiteLLM; Model Context Protocol SDK; ONNX Runtime; OpenAI SDK; PyTorch; Transformers,,https://qmetrics.net/voicestudio
+29,pi,https://github.com/earendil-works/pi,127015,TypeScript,app,,React,,,,,Anthropic SDK; Google Gen AI SDK; OpenAI SDK,,https://qmetrics.net/pi
+30,Caveman,https://github.com/JuliusBrussee/caveman,126595,Go,app,,,,,PostgreSQL; SQLite,,Anthropic SDK; Google Gen AI SDK; LangChain; LangGraph; Model Context Protocol SDK; OpenAI SDK; Vercel AI SDK,,https://qmetrics.net/caveman
+31,TradingAgents,https://github.com/TauricResearch/TradingAgents,126279,TypeScript,app,Ink (terminal UI),React,,,,,Vercel AI SDK,Bun,https://qmetrics.net/tradingagents
+32,Sherlock Project,https://github.com/sherlock-project/sherlock,122788,Python,app,,,,,,,,,https://qmetrics.net/sherlock
+33,v2rayN,https://github.com/2dust/v2rayN,122741,C#,app,WPF,,ASP.NET Core,,,,,,https://qmetrics.net/v2rayn
+34,Paperclip,https://github.com/paperclipai/paperclip,121631,TypeScript,service,,React,Express,Vite,PostgreSQL,Drizzle,Anthropic SDK; Model Context Protocol SDK; Vercel AI SDK,Tokio,https://qmetrics.net/paperclip
+35,Immich,https://github.com/immich-app/immich,121370,TypeScript,service,Flutter,React; Svelte,Express; FastAPI; NestJS; SvelteKit,Vite,PostgreSQL; Redis; SQLite,,,,https://qmetrics.net/immich
+36,Agent Reach,https://github.com/Panniantong/Agent-Reach,120093,Python,app,,,,,,,,,https://qmetrics.net/agent-reach
+37,Supabase,https://github.com/supabase/supabase,115945,TypeScript,service,,React; Vue,Astro; Next.js; Nuxt,Vite,,,Model Context Protocol SDK; OpenAI SDK; Vercel AI SDK,,https://qmetrics.net/supabase
+38,OpenDesign,https://github.com/nexu-io/open-design,112161,TypeScript,app,Electron,React,Express; Next.js,,SQLite,,Anthropic SDK; Model Context Protocol SDK; OpenAI SDK,,https://qmetrics.net/open-design
+39,frp,https://github.com/fatedier/frp,111210,Go,service,,Vue,,Vite,,,,,https://qmetrics.net/frp
+40,Gemini CLI,https://github.com/google-gemini/gemini-cli,109954,TypeScript,app,Ink (terminal UI),React,Express,,,,Google Gen AI SDK; Model Context Protocol SDK,,https://qmetrics.net/gemini-cli
+41,RuView,https://github.com/ruvnet/RuView,107316,Rust,service,Expo; Gradio; React Native; Tauri,Lit; React,FastAPI; aiohttp; axum,Vite,PostgreSQL; Redis; SQLite,SQLAlchemy; sqlx,ONNX Runtime; PyTorch,Tokio,https://qmetrics.net/ruview
+42,Terminal,https://github.com/microsoft/terminal,105654,C++,app,WPF,,,,,,,,https://qmetrics.net/terminal
+43,Neovim,https://github.com/neovim/neovim,104350,Vim Script,app,,,,,,,,,https://qmetrics.net/neovim
+44,LocalSend,https://github.com/localsend/localsend,103741,Dart,app,Flutter; Ratatui (terminal UI),,axum,,,,,Tokio,https://qmetrics.net/localsend
+45,Ghidra,https://github.com/NationalSecurityAgency/ghidra,102984,Java,app,,,,,,,,,https://qmetrics.net/ghidra
+46,HyperFrames,https://github.com/heygen-com/hyperframes,102139,TypeScript,app,,React,Hono,Vite,,,,Bun,https://qmetrics.net/hyperframes
+47,OpenCut,https://github.com/OpenCut-app/OpenCut,100411,TypeScript,app,GPUI,React,,Vite,,,,,https://qmetrics.net/opencut
+48,Deep-Live-Cam,https://github.com/hacksider/Deep-Live-Cam,99515,Python,app,Qt,,,,,,ONNX Runtime,,https://qmetrics.net/deep-live-cam
+49,T3 Code,https://github.com/pingdotgg/t3code,99469,TypeScript,app,Electron; Expo; React Native,React; Solid,Astro; Hono; Next.js; Nuxt; SvelteKit,Vite,MongoDB; MySQL; PostgreSQL,Drizzle; Prisma,Claude Agent SDK; ONNX Runtime,Bun,https://qmetrics.net/t3-code
+50,vLLM,https://github.com/vllm-project/vllm,98819,Python,service,,,axum,,,,,Tokio,https://qmetrics.net/vllm
+51,Stirling PDF,https://github.com/Stirling-Tools/Stirling-PDF,98773,TypeScript,service,Tauri,React,,Vite,,,,Tokio,https://qmetrics.net/stirling-pdf
+52,Zed,https://github.com/zed-industries/zed,96768,Rust,app,GPUI,,axum,,,SeaORM; sqlx,Anthropic SDK; Ollama client,Tokio,https://qmetrics.net/zed
+53,nvm,https://github.com/nvm-sh/nvm,96327,Shell,app,,,,,,,,,https://qmetrics.net/nvm
+54,Uptime Kuma,https://github.com/louislam/uptime-kuma,95520,JavaScript,service,,Vue,Express,Vite,MongoDB; MySQL; PostgreSQL; Redis; SQLite,,,,https://qmetrics.net/uptime-kuma
+55,RAGFlow,https://github.com/infiniflow/ragflow,95508,Go,service,Tauri,React,Gin; aiohttp,Vite,MySQL; PostgreSQL; Redis,GORM,,,https://qmetrics.net/ragflow
+56,OpenHands,https://github.com/OpenHands/OpenHands,95503,TypeScript,service,Electron,React,,Vite,,,,,https://qmetrics.net/openhands
+57,World Monitor,https://github.com/koala73/worldmonitor,94280,TypeScript,service,Tauri,,Astro; Fastify,Vite,PostgreSQL; Redis,Prisma,Anthropic SDK,,https://qmetrics.net/worldmonitor
+58,uv,https://github.com/astral-sh/uv,93274,Rust,app,,,,,,,,Tokio,https://qmetrics.net/uv
+59,Home Assistant,https://github.com/home-assistant/core,92848,Python,service,,,aiohttp,,,SQLAlchemy,,,https://qmetrics.net/home-assistant
+60,Bitcoin,https://github.com/bitcoin/bitcoin,92418,C++,app,,,,,,,,,https://qmetrics.net/bitcoin
+61,Syncthing,https://github.com/syncthing/syncthing,91684,Go,app,,,,,SQLite,,,,https://qmetrics.net/syncthing
+62,RTK,https://github.com/rtk-ai/rtk,89802,Rust,app,Ratatui (terminal UI),,axum,,SQLite,,,Tokio,https://qmetrics.net/rtk
+63,NextChat,https://github.com/ChatGPTNextWeb/NextChat,88974,TypeScript,app,Tauri,React,Next.js,,,,Model Context Protocol SDK,,https://qmetrics.net/nextchat
+64,career-ops,https://github.com/career-ops-hq/career-ops,88304,JavaScript,app,Bubble Tea (terminal UI),React,Next.js,,,,,,https://qmetrics.net/career-ops
+65,MiroFish,https://github.com/666ghj/MiroFish,88187,Python,service,,Vue,Flask,Vite,,,OpenAI SDK,,https://qmetrics.net/mirofish
+66,mall,https://github.com/macrozheng/mall,85111,Java,service,,,Spring Boot,,,,,,https://qmetrics.net/mall
+67,fzf,https://github.com/junegunn/fzf,84961,Go,app,,,,,,,,,https://qmetrics.net/fzf
+68,lazygit,https://github.com/jesseduffield/lazygit,84490,Go,app,,,,,,,,,https://qmetrics.net/lazygit
+69,PPT Master,https://github.com/hugohe3/ppt-master,84428,Python,app,,,Flask,,,,Google Gen AI SDK,,https://qmetrics.net/ppt-master
+70,PhotoCraft,https://github.com/storytold/photocraft,84405,Rust,app,egui; wgpu; winit (native window),,,,,,Model Context Protocol SDK,Tokio,https://qmetrics.net/photocraft
+71,Unsloth,https://github.com/unslothai/unsloth,83877,Python,app,GTK; Tauri,React,,Vite,,,PyTorch,Tokio,https://qmetrics.net/unsloth
+72,AFFiNE,https://github.com/toeverything/AFFiNE,82884,TypeScript,app,Capacitor; Electron,Lit; React; Vue,Express; NestJS,Vite,Redis,Prisma; sqlx,,Tokio,https://qmetrics.net/affine
+73,hackingtool,https://github.com/Z4nzu/hackingtool,82666,Python,app,Textual (terminal UI),,,,,,,,https://qmetrics.net/hackingtool
+74,Netdata,https://github.com/netdata/netdata,81894,Go,service,,,axum,,MongoDB; MySQL; PostgreSQL; Redis,,,Tokio,https://qmetrics.net/netdata
+75,Ventoy,https://github.com/ventoy/Ventoy,81873,C,app,,,,,,,,,https://qmetrics.net/ventoy
+76,Hoppscotch,https://github.com/hoppscotch/hoppscotch,81104,TypeScript,app,Tauri,Vue,Express; NestJS; axum,Vite,PostgreSQL,Prisma,,Tokio,https://qmetrics.net/hoppscotch
+77,OBS Studio,https://github.com/obsproject/obs-studio,80903,C,app,,,,,,,,,https://qmetrics.net/obs-studio
+78,AppFlowy,https://github.com/AppFlowy-IO/AppFlowy,80391,Dart,service,Flutter,,,,SQLite,Diesel,,Tokio,https://qmetrics.net/appflowy
+79,Strix,https://github.com/usestrix/strix,80322,Python,app,Bubble Tea (terminal UI),React,,Vite,,,LiteLLM; OpenAI Agents SDK; OpenAI SDK,,https://qmetrics.net/strix
+80,Caddy,https://github.com/caddyserver/caddy,80166,Go,service,,,chi,,,,,,https://qmetrics.net/caddy
+81,code-server,https://github.com/coder/code-server,80081,TypeScript,service,,,Express,,,,,,https://qmetrics.net/code-server
+82,Elasticsearch,https://github.com/elastic/elasticsearch,79489,Java,service,,,,,,,,,https://qmetrics.net/elasticsearch
+83,Grafana,https://github.com/grafana/grafana,78532,Go,service,Bubble Tea (terminal UI),React,,,MySQL; PostgreSQL; Redis; SQLite,,,,https://qmetrics.net/grafana
+84,Mole,https://github.com/tw93/Mole,78063,Shell,app,,,,,,,,,https://qmetrics.net/mole
+85,GPT4All,https://github.com/nomic-ai/gpt4all,77325,C++,app,,,,,,,Transformers,,https://qmetrics.net/gpt4all
+86,Daily Stock Analysis,https://github.com/ZhuLinsen/daily_stock_analysis,77300,Python,service,Electron,React,Astro; FastAPI,Vite,,SQLAlchemy,,,https://qmetrics.net/daily-stock-analysis
+87,OpenSpec,https://github.com/Fission-AI/OpenSpec,77021,TypeScript,app,,,,Vite,,,,,https://qmetrics.net/openspec
+88,OpenBB,https://github.com/openbq-org/OpenBB,76342,Python,service,Tauri,React,FastAPI; aiohttp,Vite,,,,Tokio,https://qmetrics.net/openbb
+89,Apache Superset,https://github.com/apache/superset,75913,Python,service,,React,Express; Flask,,Redis,SQLAlchemy,,,https://qmetrics.net/apache-superset
+90,Tabby,https://github.com/Eugeny/tabby,75842,TypeScript,app,Electron,Angular,,,,,,,https://qmetrics.net/tabby
+91,JSON Server,https://github.com/typicode/json-server,75752,JavaScript,service,,,,,,,,,https://qmetrics.net/json-server
+92,Strapi,https://github.com/strapi/strapi,73626,TypeScript,service,,React,Koa,Vite,,,Vercel AI SDK,,https://qmetrics.net/strapi
+93,act,https://github.com/nektos/act,72925,Go,app,,,,,,,,,https://qmetrics.net/act
+94,Hindsight,https://github.com/hindsightai/hindsight,72621,Python,service,Ratatui (terminal UI),Preact; React,FastAPI; Next.js; aiohttp,Vite,PostgreSQL,SQLAlchemy,Anthropic SDK; Claude Agent SDK; Google Gen AI SDK; LangChain; LiteLLM; OpenAI Agents SDK; OpenAI SDK,Tokio,https://qmetrics.net/hindsight
+95,Vaultwarden,https://github.com/dani-garcia/vaultwarden,72555,Rust,service,,,Rocket,,,Diesel,,Tokio,https://qmetrics.net/vaultwarden
+96,Cline,https://github.com/cline/cline,72227,TypeScript,app,,React,,Vite,SQLite,,Anthropic SDK; Google Gen AI SDK; Model Context Protocol SDK; OpenAI SDK; Vercel AI SDK,Bun,https://qmetrics.net/cline
+97,GPT Academic,https://github.com/binary-husky/gpt_academic,71778,Python,service,,,FastAPI,,,,Anthropic SDK; OpenAI SDK; Transformers,,https://qmetrics.net/gpt-academic
+98,Ansible,https://github.com/ansible/ansible,71715,Python,app,,,,,,,,,https://qmetrics.net/ansible
+99,Ladybird,https://github.com/LadybirdBrowser/ladybird,71627,Rust,app,,,,,,,,Tokio,https://qmetrics.net/ladybird
+100,ripgrep,https://github.com/BurntSushi/ripgrep,71031,Rust,app,,,,,,,,,https://qmetrics.net/ripgrep
+101,Mem0,https://github.com/mem0ai/mem0,70443,Python,service,,React,FastAPI; Next.js,Vite,ChromaDB; Elasticsearch; MongoDB; MySQL; PostgreSQL; Qdrant; Redis; SQLite,SQLAlchemy,Anthropic SDK; Google Gen AI SDK; LangChain; Ollama client; OpenAI SDK,,https://qmetrics.net/mem0
+102,uBlock,https://github.com/gorhill/uBlock,70219,JavaScript,app,,,,,,,,,https://qmetrics.net/ublock
+103,FlClash,https://github.com/concord-net/FlClash,69202,Dart,app,Flutter,,,,,,,Tokio,https://qmetrics.net/flclash
+104,AnythingLLM,https://github.com/Mintplex-Labs/anything-llm,69200,JavaScript,service,,React,Express,Vite,ChromaDB; LanceDB; MySQL; PostgreSQL; Qdrant,Prisma,Anthropic SDK; LangChain; Model Context Protocol SDK; ONNX Runtime; Ollama client; OpenAI SDK,,https://qmetrics.net/anythingllm
+105,Open Interpreter,https://github.com/openinterpreter/openinterpreter,69068,Rust,app,Ratatui (terminal UI),,axum,,,sqlx,Model Context Protocol SDK,Tokio,https://qmetrics.net/openinterpreter
+106,Prometheus,https://github.com/prometheus/prometheus,68438,Go,service,,React,,Vite,,,,,https://qmetrics.net/prometheus
+107,Coolify,https://github.com/coollabsio/coolify,68279,PHP,service,,Svelte,Laravel,Vite,,,,,https://qmetrics.net/coolify
+108,DeepTutor,https://github.com/HKUDS/DeepTutor,67274,Python,service,Electron,React,Next.js; aiohttp,,SQLite,,Model Context Protocol SDK; OpenAI SDK,,https://qmetrics.net/deeptutor
+109,Termux,https://github.com/termux/termux-app,66983,Java,app,,,,,,,,,https://qmetrics.net/termux
+110,Alacritty,https://github.com/alacritty/alacritty,66532,Rust,app,winit (native window),,,,,,,,https://qmetrics.net/alacritty
+111,Warp,https://github.com/warpdotdev/warp,66322,Rust,app,Ratatui (terminal UI); wgpu; winit (native window),,axum; warp,,,Diesel,Model Context Protocol SDK; ONNX Runtime,Tokio,https://qmetrics.net/warp
+112,Traefik Labs,https://github.com/traefik/traefik,66043,Go,service,,React,,Vite,Redis,,,,https://qmetrics.net/traefik
+113,NocoDB,https://github.com/nocodb/nocodb,65735,TypeScript,service,,React,Express; NestJS; Nuxt,,ClickHouse; MySQL; PostgreSQL; Redis; SQLite,,OpenAI SDK; Vercel AI SDK,,https://qmetrics.net/nocodb
+114,Win11Debloat,https://github.com/Raphire/Win11Debloat,65475,PowerShell,app,,,,,,,,,https://qmetrics.net/win11debloat
+115,Ghostty,https://github.com/ghostty-org/ghostty,65206,Zig,app,,,,,,,,,https://qmetrics.net/ghostty
+116,Memos,https://github.com/usememos/memos,65077,Go,service,,React,,Vite,MySQL; PostgreSQL; SQLite,,,,https://qmetrics.net/memos
+117,LiteLLM,https://github.com/BerriAI/litellm,65051,Python,service,,React,Next.js; aiohttp; axum,Vite,PostgreSQL; Qdrant; Redis; SQLite,sqlx,Anthropic SDK; OpenAI SDK; Vercel AI SDK,Tokio,https://qmetrics.net/litellm
+118,MarkText,https://github.com/marktext/marktext,64920,TypeScript,app,Electron,Vue,,Vite,,,,,https://qmetrics.net/marktext
+119,Magisk,https://github.com/topjohnwu/Magisk,64771,Kotlin,app,,,,,,,,,https://qmetrics.net/magisk
+120,CleanYourTV,https://github.com/Gathin23/cleanyourtv,64665,Python,app,,,,,,,,,https://qmetrics.net/cleanyourtv
+121,Pake,https://github.com/tw93/Pake,64432,Rust,app,GTK; Tauri,,,Vite,,,,Tokio,https://qmetrics.net/pake
+122,drawio-desktop,https://github.com/jgraph/drawio-desktop,64415,JavaScript,app,Electron,,,,,,,,https://qmetrics.net/drawio-desktop
+123,openpilot,https://github.com/commaai/openpilot,64391,Python,app,,,,,,,,,https://qmetrics.net/openpilot
+124,TrendRadar,https://github.com/sansan0/TrendRadar,64367,TypeScript,service,,React,,Vite,,,LiteLLM,,https://qmetrics.net/trendradar
+125,Plane,https://github.com/makeplane/plane,64207,TypeScript,service,,React,Django; Express,Vite,PostgreSQL; Redis,,OpenAI SDK,,https://qmetrics.net/plane
+126,Penpot,https://github.com/penpot/penpot,63460,Clojure,service,,React,Express,Vite,Redis,,,,https://qmetrics.net/penpot
+127,Voicebox,https://github.com/jamiepine/voicebox,62775,Python,app,Tauri,React,FastAPI,Vite,,SQLAlchemy,ONNX Runtime; PyTorch; Transformers,Tokio,https://qmetrics.net/voicebox
+128,Pi-hole,https://github.com/pi-hole/pi-hole,62728,Shell,service,,,,,,,,,https://qmetrics.net/pi-hole
+129,Twenty,https://github.com/twentyhq/twenty,62230,TypeScript,service,Electron,React,Express; NestJS,Vite,ClickHouse; PostgreSQL; Redis,TypeORM,Vercel AI SDK,,https://qmetrics.net/twenty
+130,bat,https://github.com/sharkdp/bat,61844,Rust,app,,,,,,,,,https://qmetrics.net/bat
+131,Rclone,https://github.com/rclone/rclone,61749,Go,app,,,chi,,,,,,https://qmetrics.net/rclone
+132,Starship,https://github.com/starship/starship,61237,Rust,app,,,,,,,,,https://qmetrics.net/starship
+133,MemPalace,https://github.com/MemPalace/mempalace,60931,Python,service,,,,,ChromaDB; SQLite,,,,https://qmetrics.net/mempalace
+134,Jellyfin,https://github.com/jellyfin/jellyfin,60485,C#,service,,,ASP.NET Core,,SQLite,Entity Framework Core,,,https://qmetrics.net/jellyfin
+135,Real-Time Voice Cloning,https://github.com/CorentinJ/Real-Time-Voice-Cloning,60273,Python,app,Qt,,,,,,,,https://qmetrics.net/real-time-voice-cloning
+136,Meilisearch,https://github.com/meilisearch/meilisearch,60210,Rust,service,,,Rocket; actix-web,,,,,Tokio,https://qmetrics.net/meilisearch
+137,Gitea,https://github.com/go-gitea/gitea,59620,Go,service,,Vue,chi,Vite,MySQL; PostgreSQL; Redis; SQLite,,,,https://qmetrics.net/gitea
+138,Motrix,https://github.com/agalwood/Motrix,59609,TypeScript,app,Electron,React,Fastify,Vite,SQLite,,,,https://qmetrics.net/motrix
+139,OpenCodeReview,https://github.com/alibaba/open-code-review,59362,Go,app,,React,,,,,,,https://qmetrics.net/open-code-review
+140,Appwrite,https://github.com/appwrite/appwrite,58898,TypeScript,service,,React,,Vite,MongoDB; PostgreSQL; Redis; SQLite,,,Bun; Tokio,https://qmetrics.net/appwrite
+141,serviette,https://github.com/pathwaycom/serviette,58595,Python,service,,,FastAPI,,DuckDB,,OpenAI SDK,,https://qmetrics.net/serviette
+142,Freqtrade,https://github.com/freqtrade/freqtrade,57912,Python,app,,,FastAPI; aiohttp,,,SQLAlchemy,,,https://qmetrics.net/freqtrade
+143,PrivateGPT,https://github.com/zylon-ai/private-gpt,57683,Python,service,,,FastAPI,,,,,,https://qmetrics.net/private-gpt
+144,FaceSwap,https://github.com/deepfakes/faceswap,57655,Python,app,,,,,,,,,https://qmetrics.net/faceswap
+145,goose,https://github.com/aaif-goose/goose,57615,Rust,app,Electron,React,Express; axum,Vite,,sqlx,Model Context Protocol SDK; Vercel AI SDK; llama.cpp bindings,Tokio,https://qmetrics.net/goose
+146,Joplin,https://github.com/laurent22/joplin,57604,TypeScript,app,Electron; Expo; React Native,React,Koa,,PostgreSQL; SQLite,,ONNX Runtime,,https://qmetrics.net/joplin
+147,You-Get,https://github.com/soimort/you-get,56841,Python,app,,,,,,,,,https://qmetrics.net/you-get
+148,PowerShell,https://github.com/PowerShell/PowerShell,56516,C#,app,WPF,,,,,,,,https://qmetrics.net/powershell
+149,Odoo,https://github.com/odoo/odoo,56482,Python,service,,,,,PostgreSQL,,,,https://qmetrics.net/odoo
+150,LX Music,https://github.com/lyswhut/lx-music-desktop,56338,TypeScript,app,Electron,Vue,,,SQLite,,,,https://qmetrics.net/lx-music
+151,ImHex,https://github.com/WerWolv/ImHex,56310,C++,app,,,,,,,,,https://qmetrics.net/imhex
+152,Ghost,https://github.com/TryGhost/Ghost,56033,TypeScript,service,,React,Express; Hono,Vite,MySQL; SQLite,,,,https://qmetrics.net/ghost
+153,herdr,https://github.com/herdrdev/herdr,55388,Rust,app,Ratatui (terminal UI),,,,,,,Tokio,https://qmetrics.net/herdr
+154,dive,https://github.com/wagoodman/dive,54808,Go,app,Bubble Tea (terminal UI),,,,,,,,https://qmetrics.net/dive
+155,Windows Docker,https://github.com/dockur/windows,54557,Shell,service,,,,,,,,,https://qmetrics.net/windows-docker
+156,Cherry Studio,https://github.com/CherryHQ/cherry-studio,54403,TypeScript,app,Electron,React,,Vite,SQLite,,Anthropic SDK; Claude Agent SDK; Google Gen AI SDK; Model Context Protocol SDK; ONNX Runtime; Vercel AI SDK,,https://qmetrics.net/cherry-studio
+157,Upscayl,https://github.com/upscayl/upscayl,54301,TypeScript,app,Electron,React,Next.js,,,,,,https://qmetrics.net/upscayl
+158,Fooocus,https://github.com/lllyasviel/Fooocus,54107,Python,app,,,,,,,,,https://qmetrics.net/fooocus
+159,Shannon,https://github.com/KeygraphHQ/shannon,53495,TypeScript,app,,,,,,,,,https://qmetrics.net/shannon
+160,New API,https://github.com/QuantumNous/new-api,53443,Go,service,Electron,React,Gin,,ClickHouse; MySQL; PostgreSQL; Redis,GORM,Vercel AI SDK,,https://qmetrics.net/new-api
+161,etcd,https://github.com/etcd-io/etcd,52721,Go,service,,,,,,,,,https://qmetrics.net/etcd
+162,DBeaver,https://github.com/dbeaver/dbeaver,52690,Java,app,,,,,,,,,https://qmetrics.net/dbeaver
+163,Project AIRI,https://github.com/moeru-ai/airi,52337,TypeScript,service,Capacitor; Electron,Vue,Hono,Vite,PostgreSQL; Redis,Drizzle,Google Gen AI SDK; Model Context Protocol SDK; ONNX Runtime,,https://qmetrics.net/airi
+164,jadx,https://github.com/skylot/jadx,52329,Java,app,,,,,,,,,https://qmetrics.net/jadx
+165,Ruff,https://github.com/astral-sh/ruff,51948,Rust,app,,,,,,,,,https://qmetrics.net/ruff
+166,3X-UI,https://github.com/MHSanaei/3x-ui,51624,Go,service,,React,Gin,Vite,PostgreSQL; SQLite,GORM,,,https://qmetrics.net/3x-ui
+167,ClickHouse,https://github.com/ClickHouse/ClickHouse,51560,C++,service,,,,,,,,,https://qmetrics.net/clickhouse
+168,go-ethereum,https://github.com/ethereum/go-ethereum,51505,Go,service,,,,,,,,,https://qmetrics.net/go-ethereum
+169,Spotube,https://github.com/team-spotube/spotube,51339,Kotlin,app,,,,,,,,Tokio,https://qmetrics.net/spotube
+170,tmux,https://github.com/tmux/tmux,50976,C,app,,,,,,,,,https://qmetrics.net/tmux
+171,Metabase,https://github.com/metabase/metabase,50924,Clojure,service,,React,,Vite,,,,Bun,https://qmetrics.net/metabase
+172,LocalAI,https://github.com/mudler/LocalAI,50862,Go,service,Capacitor; Electron; Gradio,React,Echo; Hono,Vite,PostgreSQL; SQLite,GORM,Model Context Protocol SDK; Transformers,Tokio,https://qmetrics.net/localai
+173,Cal.diy,https://github.com/calcom/cal.diy,50815,TypeScript,service,Ink (terminal UI),React,NestJS; Next.js,Vite,PostgreSQL; Redis,Prisma,,,https://qmetrics.net/cal-diy
+174,Huginn,https://github.com/huginn/huginn,50770,Ruby,service,,,Rails,,MySQL; PostgreSQL,,,,https://qmetrics.net/huginn
+175,nanobot,https://github.com/HKUDS/nanobot,50743,Python,service,,React,aiohttp,Vite,,,Anthropic SDK; Model Context Protocol SDK; OpenAI SDK,Bun,https://qmetrics.net/nanobot
+176,Mastodon,https://github.com/mastodon/mastodon,50659,Ruby,service,,React,Express; Rails,Vite,PostgreSQL; Redis,,,,https://qmetrics.net/mastodon
+177,Homebrew,https://github.com/Homebrew/brew,50573,Ruby,app,,,,,,,,,https://qmetrics.net/homebrew
+178,AList,https://github.com/AlistGo/alist,50538,Go,service,Bubble Tea (terminal UI),,Gin,,,GORM,Model Context Protocol SDK,,https://qmetrics.net/alist
+179,Aider,https://github.com/Aider-AI/aider,50464,Python,app,,,FastAPI; Starlette; aiohttp,,,,LiteLLM; OpenAI SDK,,https://qmetrics.net/aider
+180,Codebase Memory,https://github.com/DeusData/codebase-memory-mcp,49991,C,service,,React,,Vite,,,,,https://qmetrics.net/codebase-memory
+181,Paperless-ngx,https://github.com/paperless-ngx/paperless-ngx,49275,Python,service,,Angular,Django,,Redis; SQLite,,Ollama client; OpenAI SDK; PyTorch,,https://qmetrics.net/paperless-ngx
+182,Bruno,https://github.com/usebruno/bruno,48863,JavaScript,app,Electron,React,Express,,,,Vercel AI SDK,,https://qmetrics.net/bruno
+183,exo,https://github.com/exo-explore/exo,48809,Python,app,,Svelte,FastAPI; SvelteKit; aiohttp,Vite,,,Transformers,Tokio,https://qmetrics.net/exo
+184,JeecgBoot,https://github.com/jeecgboot/JeecgBoot,48790,Java,service,,Vue,Spring Boot,Vite,,,,,https://qmetrics.net/jeecgboot
+185,magpie,https://github.com/yetone/magpie,48461,Go,app,Bubble Tea (terminal UI); Wails,,,,SQLite,,,,https://qmetrics.net/magpie
+186,AstrBot,https://github.com/AstrBotDevs/AstrBot,48382,Python,service,,Vue,FastAPI; aiohttp,Vite,SQLite,SQLAlchemy; SQLModel,Anthropic SDK; Google Gen AI SDK; Model Context Protocol SDK; OpenAI SDK,,https://qmetrics.net/astrbot
+187,CowAgent,https://github.com/zhayujie/CowAgent,48332,Python,service,Electron; React Native,React,aiohttp,Vite,,,,,https://qmetrics.net/cowagent
+188,NVM for Windows,https://github.com/nvm-windows/nvm,48321,Inno Setup,app,,,,,,,,,https://qmetrics.net/nvm-for-windows
+189,Discourse,https://github.com/discourse/discourse,48192,Ruby,service,,,,Vite,MySQL; PostgreSQL; Redis; SQLite,,,,https://qmetrics.net/discourse
+190,LibreChat,https://github.com/LibreChat-AI/LibreChat,48182,TypeScript,service,,React,Express,,MongoDB; PostgreSQL; Redis,,Google Gen AI SDK; Model Context Protocol SDK; OpenAI SDK,Bun,https://qmetrics.net/librechat
+191,Gogs,https://github.com/gogs/gogs,48049,Go,service,,React,,Vite,MySQL; PostgreSQL,GORM,,,https://qmetrics.net/gogs
+192,acme.sh,https://github.com/acmesh-official/acme.sh,48047,Shell,app,,,,,,,,,https://qmetrics.net/acme-sh
+193,cobalt,https://github.com/imputnet/cobalt,47938,Svelte,service,,Svelte,Express; SvelteKit,Vite,Redis,,,,https://qmetrics.net/cobalt
+194,Apache Airflow,https://github.com/apache/airflow,47919,Python,service,,React,FastAPI; Starlette,Vite,SQLite,SQLAlchemy,,,https://qmetrics.net/airflow
+195,TextGen,https://github.com/oobabooga/textgen,47763,Python,app,,,FastAPI,,,,Model Context Protocol SDK; Transformers,,https://qmetrics.net/textgen
+196,SiYuan,https://github.com/siyuan-note/siyuan,47683,TypeScript,app,Electron,,Gin,,SQLite,,,,https://qmetrics.net/siyuan
+197,RSSHub,https://github.com/DIYgod/RSSHub,47672,TypeScript,service,,,Hono,,Redis,,,,https://qmetrics.net/rsshub
+198,copyparty,https://github.com/9001/copyparty,47628,Python,service,,,,,,,,,https://qmetrics.net/copyparty
+199,GitHub CLI,https://github.com/cli/cli,47612,Go,app,,,,,,,,,https://qmetrics.net/github-cli
+200,mitmproxy,https://github.com/mitmproxy/mitmproxy,47607,Python,app,,React,Flask,Vite,,,,,https://qmetrics.net/mitmproxy

@@ -1,0 +1,93 @@
+category,label,projects,share_of_200
+app / UI framework,Electron,26,13.0%
+app / UI framework,Tauri,15,7.5%
+app / UI framework,Bubble Tea (terminal UI),7,3.5%
+app / UI framework,Ratatui (terminal UI),7,3.5%
+app / UI framework,GTK,6,3.0%
+app / UI framework,Flutter,5,2.5%
+app / UI framework,React Native,5,2.5%
+app / UI framework,Expo,4,2.0%
+app / UI framework,WPF,4,2.0%
+app / UI framework,winit (native window),4,2.0%
+app / UI framework,Capacitor,3,1.5%
+app / UI framework,Gradio,3,1.5%
+app / UI framework,Ink (terminal UI),3,1.5%
+app / UI framework,GPUI,2,1.0%
+app / UI framework,Qt,2,1.0%
+app / UI framework,wgpu,2,1.0%
+app / UI framework,Streamlit,1,0.5%
+app / UI framework,Textual (terminal UI),1,0.5%
+app / UI framework,Wails,1,0.5%
+app / UI framework,WinUI / Windows App SDK,1,0.5%
+app / UI framework,egui,1,0.5%
+frontend library,React,70,35.0%
+frontend library,Vue,13,6.5%
+frontend library,Svelte,5,2.5%
+frontend library,Solid,3,1.5%
+frontend library,Angular,2,1.0%
+frontend library,Lit,2,1.0%
+frontend library,Preact,1,0.5%
+web / server framework,Express,23,11.5%
+web / server framework,FastAPI,21,10.5%
+web / server framework,aiohttp,16,8.0%
+web / server framework,axum,14,7.0%
+web / server framework,Next.js,12,6.0%
+web / server framework,Hono,8,4.0%
+web / server framework,Gin,6,3.0%
+web / server framework,NestJS,6,3.0%
+web / server framework,Astro,5,2.5%
+web / server framework,SvelteKit,5,2.5%
+web / server framework,Flask,4,2.0%
+web / server framework,Starlette,4,2.0%
+web / server framework,Nuxt,3,1.5%
+web / server framework,chi,3,1.5%
+web / server framework,ASP.NET Core,2,1.0%
+web / server framework,Django,2,1.0%
+web / server framework,Fastify,2,1.0%
+web / server framework,Koa,2,1.0%
+web / server framework,Rails,2,1.0%
+web / server framework,Rocket,2,1.0%
+web / server framework,Spring Boot,2,1.0%
+web / server framework,warp,2,1.0%
+web / server framework,Echo,1,0.5%
+web / server framework,Laravel,1,0.5%
+web / server framework,actix-web,1,0.5%
+build tool,Vite,73,36.5%
+database / store,SQLite,39,19.5%
+database / store,PostgreSQL,37,18.5%
+database / store,Redis,31,15.5%
+database / store,MySQL,15,7.5%
+database / store,MongoDB,7,3.5%
+database / store,ClickHouse,4,2.0%
+database / store,Qdrant,4,2.0%
+database / store,ChromaDB,3,1.5%
+database / store,DuckDB,2,1.0%
+database / store,Elasticsearch,1,0.5%
+database / store,LanceDB,1,0.5%
+ORM / query layer,SQLAlchemy,13,6.5%
+ORM / query layer,sqlx,7,3.5%
+ORM / query layer,GORM,6,3.0%
+ORM / query layer,Prisma,6,3.0%
+ORM / query layer,Drizzle,4,2.0%
+ORM / query layer,Diesel,3,1.5%
+ORM / query layer,SQLModel,2,1.0%
+ORM / query layer,Entity Framework Core,1,0.5%
+ORM / query layer,SeaORM,1,0.5%
+ORM / query layer,TypeORM,1,0.5%
+AI / LLM SDK,Model Context Protocol SDK,28,14.0%
+AI / LLM SDK,OpenAI SDK,27,13.5%
+AI / LLM SDK,Anthropic SDK,16,8.0%
+AI / LLM SDK,Vercel AI SDK,15,7.5%
+AI / LLM SDK,Google Gen AI SDK,14,7.0%
+AI / LLM SDK,ONNX Runtime,11,5.5%
+AI / LLM SDK,Transformers,11,5.5%
+AI / LLM SDK,PyTorch,8,4.0%
+AI / LLM SDK,LiteLLM,7,3.5%
+AI / LLM SDK,LangChain,6,3.0%
+AI / LLM SDK,Claude Agent SDK,5,2.5%
+AI / LLM SDK,Ollama client,5,2.5%
+AI / LLM SDK,LangGraph,2,1.0%
+AI / LLM SDK,OpenAI Agents SDK,2,1.0%
+AI / LLM SDK,llama.cpp bindings,1,0.5%
+runtime,Tokio,40,20.0%
+runtime,Bun,10,5.0%
