@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Open-source stacks: what the 200 most-starred open-source apps and services are built with (December 2026)"
+authors:
+  - name: "qmetrics.net"
+license: CC-BY-4.0
+repository-code: "https://github.com/pavelfedorov1/open-source-stacks"
+url: "https://qmetrics.net"
+date-released: "2026-12-16"
+keywords:
+  - "open source"
+  - "github"
+  - "software stacks"
+  - "frameworks"
+  - "databases"
+  - "dataset"

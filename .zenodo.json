@@ -1,0 +1,32 @@
+{
+  "title": "Open-source stacks: what the 200 most-starred open-source apps and services are built with (December 2026)",
+  "description": "Frameworks, frontends, databases, build tools and languages of the 200 most-starred open-source apps and services on GitHub, read from each repository's dependency files. Snapshot 16 December 2026.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "qmetrics.net"
+    }
+  ],
+  "keywords": [
+    "open source",
+    "github",
+    "software stacks",
+    "frameworks",
+    "databases",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pavelfedorov1/open-source-stacks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://qmetrics.net",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
