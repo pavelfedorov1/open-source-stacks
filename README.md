@@ -1,5 +1,7 @@
 # Open-source stacks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331300.svg)](https://doi.org/10.5281/zenodo.25331300)
+
 What the 200 most-starred open-source **apps and services** on GitHub are built with: their app framework, frontend,
 web framework, database, ORM, AI SDKs and runtime, taken from the dependency files in each repository. Every label links
 to the file it came from.
